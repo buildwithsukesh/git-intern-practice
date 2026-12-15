@@ -16,4 +16,5 @@ This repository is created to practise Git and GitHub as part of my full-stack d
 
 ## Team
 
-View the [team roster](docs/roster.md) for the list of contributors.git 
+
+View the [team roster](docs/roster.md) for the list of contributors.
